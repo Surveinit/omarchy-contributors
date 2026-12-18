@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-17T11:00:09Z",
+  "generatedAt": "2026-12-18T10:37:04Z",
   "repository": "basecamp/omarchy",
   "contributors": [
     {
       "login": "dhh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2741?v=4",
       "profileUrl": "https://github.com/dhh",
-      "commits": 5810
+      "commits": 5835
     },
     {
       "login": "ryanrhughes",
@@ -18,7 +18,7 @@
       "login": "omarchybot",
       "avatarUrl": "https://avatars.githubusercontent.com/u/317366263?v=4",
       "profileUrl": "https://github.com/omarchybot",
-      "commits": 627
+      "commits": 641
     },
     {
       "login": "emirb",
@@ -57,16 +57,16 @@
       "commits": 53
     },
     {
+      "login": "ThePrimeagen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4458174?v=4",
+      "profileUrl": "https://github.com/ThePrimeagen",
+      "commits": 51
+    },
+    {
       "login": "acrogenesis",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1312687?v=4",
       "profileUrl": "https://github.com/acrogenesis",
       "commits": 47
-    },
-    {
-      "login": "ThePrimeagen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4458174?v=4",
-      "profileUrl": "https://github.com/ThePrimeagen",
-      "commits": 42
     },
     {
       "login": "ErikMelton",
@@ -91,6 +91,12 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/77543049?v=4",
       "profileUrl": "https://github.com/tahayvr",
       "commits": 19
+    },
+    {
+      "login": "NocturnusCoder",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/108350022?v=4",
+      "profileUrl": "https://github.com/NocturnusCoder",
+      "commits": 18
     },
     {
       "login": "maralcbr",
@@ -2082,12 +2088,6 @@
       "login": "franciscoaccabral",
       "avatarUrl": "https://avatars.githubusercontent.com/u/42218143?v=4",
       "profileUrl": "https://github.com/franciscoaccabral",
-      "commits": 1
-    },
-    {
-      "login": "fuchsblau",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/53911?v=4",
-      "profileUrl": "https://github.com/fuchsblau",
       "commits": 1
     },
     {
