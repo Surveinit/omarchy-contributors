@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T10:37:04Z",
+  "generatedAt": "2026-12-19T10:06:24Z",
   "repository": "basecamp/omarchy",
   "contributors": [
     {
       "login": "dhh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2741?v=4",
       "profileUrl": "https://github.com/dhh",
-      "commits": 5835
+      "commits": 5840
     },
     {
       "login": "ryanrhughes",
@@ -18,7 +18,7 @@
       "login": "omarchybot",
       "avatarUrl": "https://avatars.githubusercontent.com/u/317366263?v=4",
       "profileUrl": "https://github.com/omarchybot",
-      "commits": 641
+      "commits": 644
     },
     {
       "login": "emirb",
@@ -45,6 +45,12 @@
       "commits": 66
     },
     {
+      "login": "ThePrimeagen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4458174?v=4",
+      "profileUrl": "https://github.com/ThePrimeagen",
+      "commits": 54
+    },
+    {
       "login": "scottjones",
       "avatarUrl": "https://avatars.githubusercontent.com/u/444693?v=4",
       "profileUrl": "https://github.com/scottjones",
@@ -57,12 +63,6 @@
       "commits": 53
     },
     {
-      "login": "ThePrimeagen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4458174?v=4",
-      "profileUrl": "https://github.com/ThePrimeagen",
-      "commits": 51
-    },
-    {
       "login": "acrogenesis",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1312687?v=4",
       "profileUrl": "https://github.com/acrogenesis",
@@ -73,6 +73,12 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/798237?v=4",
       "profileUrl": "https://github.com/ErikMelton",
       "commits": 27
+    },
+    {
+      "login": "maralcbr",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/116872?v=4",
+      "profileUrl": "https://github.com/maralcbr",
+      "commits": 19
     },
     {
       "login": "pomartel",
@@ -96,12 +102,6 @@
       "login": "NocturnusCoder",
       "avatarUrl": "https://avatars.githubusercontent.com/u/108350022?v=4",
       "profileUrl": "https://github.com/NocturnusCoder",
-      "commits": 18
-    },
-    {
-      "login": "maralcbr",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/116872?v=4",
-      "profileUrl": "https://github.com/maralcbr",
       "commits": 18
     },
     {
@@ -1086,6 +1086,12 @@
       "login": "luoshuu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/149246609?v=4",
       "profileUrl": "https://github.com/luoshuu",
+      "commits": 2
+    },
+    {
+      "login": "malik-na",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/104218167?v=4",
+      "profileUrl": "https://github.com/malik-na",
       "commits": 2
     },
     {
@@ -2466,12 +2472,6 @@
       "login": "martinstork",
       "avatarUrl": "https://avatars.githubusercontent.com/u/15929191?v=4",
       "profileUrl": "https://github.com/martinstork",
-      "commits": 1
-    },
-    {
-      "login": "matt-h",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/664294?v=4",
-      "profileUrl": "https://github.com/matt-h",
       "commits": 1
     },
     {
