@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:06:24Z",
+  "generatedAt": "2026-12-20T10:11:57Z",
   "repository": "basecamp/omarchy",
   "contributors": [
     {
@@ -1695,6 +1695,12 @@
       "commits": 1
     },
     {
+      "login": "allanclempe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13680148?v=4",
+      "profileUrl": "https://github.com/allanclempe",
+      "commits": 1
+    },
+    {
       "login": "almondsun",
       "avatarUrl": "https://avatars.githubusercontent.com/u/200399178?v=4",
       "profileUrl": "https://github.com/almondsun",
@@ -2574,12 +2580,6 @@
       "login": "rdereparadores",
       "avatarUrl": "https://avatars.githubusercontent.com/u/146971479?v=4",
       "profileUrl": "https://github.com/rdereparadores",
-      "commits": 1
-    },
-    {
-      "login": "remshams",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/10899354?v=4",
-      "profileUrl": "https://github.com/remshams",
       "commits": 1
     },
     {
