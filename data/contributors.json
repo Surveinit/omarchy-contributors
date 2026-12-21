@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T10:11:57Z",
+  "generatedAt": "2026-12-21T11:55:09Z",
   "repository": "basecamp/omarchy",
   "contributors": [
     {
       "login": "dhh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2741?v=4",
       "profileUrl": "https://github.com/dhh",
-      "commits": 5840
+      "commits": 5846
     },
     {
       "login": "ryanrhughes",
@@ -18,7 +18,7 @@
       "login": "omarchybot",
       "avatarUrl": "https://avatars.githubusercontent.com/u/317366263?v=4",
       "profileUrl": "https://github.com/omarchybot",
-      "commits": 644
+      "commits": 648
     },
     {
       "login": "emirb",
@@ -48,7 +48,7 @@
       "login": "ThePrimeagen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4458174?v=4",
       "profileUrl": "https://github.com/ThePrimeagen",
-      "commits": 54
+      "commits": 60
     },
     {
       "login": "scottjones",
