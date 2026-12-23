@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T11:42:18Z",
+  "generatedAt": "2026-12-23T11:33:55Z",
   "repository": "basecamp/omarchy",
   "contributors": [
     {
       "login": "dhh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2741?v=4",
       "profileUrl": "https://github.com/dhh",
-      "commits": 5846
+      "commits": 5850
     },
     {
       "login": "ryanrhughes",
@@ -18,7 +18,7 @@
       "login": "omarchybot",
       "avatarUrl": "https://avatars.githubusercontent.com/u/317366263?v=4",
       "profileUrl": "https://github.com/omarchybot",
-      "commits": 649
+      "commits": 652
     },
     {
       "login": "emirb",
@@ -48,7 +48,7 @@
       "login": "ThePrimeagen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4458174?v=4",
       "profileUrl": "https://github.com/ThePrimeagen",
-      "commits": 63
+      "commits": 66
     },
     {
       "login": "scottjones",
@@ -78,7 +78,7 @@
       "login": "maralcbr",
       "avatarUrl": "https://avatars.githubusercontent.com/u/116872?v=4",
       "profileUrl": "https://github.com/maralcbr",
-      "commits": 19
+      "commits": 21
     },
     {
       "login": "pomartel",
@@ -1317,12 +1317,6 @@
       "commits": 1
     },
     {
-      "login": "Cliffback",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/51080320?v=4",
-      "profileUrl": "https://github.com/Cliffback",
-      "commits": 1
-    },
-    {
       "login": "CryptoCain",
       "avatarUrl": "https://avatars.githubusercontent.com/u/205632125?v=4",
       "profileUrl": "https://github.com/CryptoCain",
@@ -1602,6 +1596,12 @@
       "login": "Ziryt",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43845008?v=4",
       "profileUrl": "https://github.com/Ziryt",
+      "commits": 1
+    },
+    {
+      "login": "a-polle",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/213679792?v=4",
+      "profileUrl": "https://github.com/a-polle",
       "commits": 1
     },
     {
