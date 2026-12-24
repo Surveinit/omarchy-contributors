@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T11:33:55Z",
+  "generatedAt": "2026-12-24T11:36:29Z",
   "repository": "basecamp/omarchy",
   "contributors": [
     {
       "login": "dhh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2741?v=4",
       "profileUrl": "https://github.com/dhh",
-      "commits": 5850
+      "commits": 5871
     },
     {
       "login": "ryanrhughes",
@@ -18,13 +18,13 @@
       "login": "omarchybot",
       "avatarUrl": "https://avatars.githubusercontent.com/u/317366263?v=4",
       "profileUrl": "https://github.com/omarchybot",
-      "commits": 652
+      "commits": 666
     },
     {
       "login": "emirb",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3412241?v=4",
       "profileUrl": "https://github.com/emirb",
-      "commits": 193
+      "commits": 194
     },
     {
       "login": "spencerbull",
@@ -36,7 +36,7 @@
       "login": "birkskyum",
       "avatarUrl": "https://avatars.githubusercontent.com/u/74932975?v=4",
       "profileUrl": "https://github.com/birkskyum",
-      "commits": 67
+      "commits": 69
     },
     {
       "login": "AFOliveira",
@@ -459,6 +459,12 @@
       "commits": 4
     },
     {
+      "login": "jpo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28533?v=4",
+      "profileUrl": "https://github.com/jpo",
+      "commits": 4
+    },
+    {
       "login": "khpark43",
       "avatarUrl": "https://avatars.githubusercontent.com/u/72776061?v=4",
       "profileUrl": "https://github.com/khpark43",
@@ -672,12 +678,6 @@
       "login": "jondkinney",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4521?v=4",
       "profileUrl": "https://github.com/jondkinney",
-      "commits": 3
-    },
-    {
-      "login": "jpo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28533?v=4",
-      "profileUrl": "https://github.com/jpo",
       "commits": 3
     },
     {
