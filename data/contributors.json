@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T11:36:29Z",
+  "generatedAt": "2026-12-25T11:36:14Z",
   "repository": "basecamp/omarchy",
   "contributors": [
     {
       "login": "dhh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2741?v=4",
       "profileUrl": "https://github.com/dhh",
-      "commits": 5871
+      "commits": 5891
     },
     {
       "login": "ryanrhughes",
@@ -18,13 +18,13 @@
       "login": "omarchybot",
       "avatarUrl": "https://avatars.githubusercontent.com/u/317366263?v=4",
       "profileUrl": "https://github.com/omarchybot",
-      "commits": 666
+      "commits": 682
     },
     {
       "login": "emirb",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3412241?v=4",
       "profileUrl": "https://github.com/emirb",
-      "commits": 194
+      "commits": 195
     },
     {
       "login": "spencerbull",
@@ -36,18 +36,18 @@
       "login": "birkskyum",
       "avatarUrl": "https://avatars.githubusercontent.com/u/74932975?v=4",
       "profileUrl": "https://github.com/birkskyum",
-      "commits": 69
-    },
-    {
-      "login": "AFOliveira",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/149520572?v=4",
-      "profileUrl": "https://github.com/AFOliveira",
-      "commits": 66
+      "commits": 70
     },
     {
       "login": "ThePrimeagen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4458174?v=4",
       "profileUrl": "https://github.com/ThePrimeagen",
+      "commits": 68
+    },
+    {
+      "login": "AFOliveira",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/149520572?v=4",
+      "profileUrl": "https://github.com/AFOliveira",
       "commits": 66
     },
     {
@@ -195,6 +195,12 @@
       "commits": 8
     },
     {
+      "login": "AnPod",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1073516?v=4",
+      "profileUrl": "https://github.com/AnPod",
+      "commits": 7
+    },
+    {
       "login": "jdvmi00",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1334144?v=4",
       "profileUrl": "https://github.com/jdvmi00",
@@ -222,12 +228,6 @@
       "login": "Adolanium",
       "avatarUrl": "https://avatars.githubusercontent.com/u/94890352?v=4",
       "profileUrl": "https://github.com/Adolanium",
-      "commits": 6
-    },
-    {
-      "login": "AnPod",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1073516?v=4",
-      "profileUrl": "https://github.com/AnPod",
       "commits": 6
     },
     {
