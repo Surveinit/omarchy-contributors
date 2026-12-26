@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T11:36:14Z",
+  "generatedAt": "2026-12-26T11:01:14Z",
   "repository": "basecamp/omarchy",
   "contributors": [
     {
       "login": "dhh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2741?v=4",
       "profileUrl": "https://github.com/dhh",
-      "commits": 5891
+      "commits": 5912
     },
     {
       "login": "ryanrhughes",
@@ -18,31 +18,31 @@
       "login": "omarchybot",
       "avatarUrl": "https://avatars.githubusercontent.com/u/317366263?v=4",
       "profileUrl": "https://github.com/omarchybot",
-      "commits": 682
+      "commits": 719
     },
     {
       "login": "emirb",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3412241?v=4",
       "profileUrl": "https://github.com/emirb",
-      "commits": 195
+      "commits": 234
     },
     {
       "login": "spencerbull",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7035687?v=4",
       "profileUrl": "https://github.com/spencerbull",
-      "commits": 119
+      "commits": 121
+    },
+    {
+      "login": "ThePrimeagen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4458174?v=4",
+      "profileUrl": "https://github.com/ThePrimeagen",
+      "commits": 70
     },
     {
       "login": "birkskyum",
       "avatarUrl": "https://avatars.githubusercontent.com/u/74932975?v=4",
       "profileUrl": "https://github.com/birkskyum",
       "commits": 70
-    },
-    {
-      "login": "ThePrimeagen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/4458174?v=4",
-      "profileUrl": "https://github.com/ThePrimeagen",
-      "commits": 68
     },
     {
       "login": "AFOliveira",
@@ -105,6 +105,12 @@
       "commits": 18
     },
     {
+      "login": "chessing234",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/134995372?v=4",
+      "profileUrl": "https://github.com/chessing234",
+      "commits": 16
+    },
+    {
       "login": "jasasonc",
       "avatarUrl": "https://avatars.githubusercontent.com/u/78748619?v=4",
       "profileUrl": "https://github.com/jasasonc",
@@ -147,15 +153,15 @@
       "commits": 10
     },
     {
-      "login": "chessing234",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/134995372?v=4",
-      "profileUrl": "https://github.com/chessing234",
-      "commits": 10
-    },
-    {
       "login": "ryanyogan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/41596?v=4",
       "profileUrl": "https://github.com/ryanyogan",
+      "commits": 10
+    },
+    {
+      "login": "sanjyay",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/102979855?v=4",
+      "profileUrl": "https://github.com/sanjyay",
       "commits": 10
     },
     {
@@ -222,6 +228,12 @@
       "login": "rmacklin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1863540?v=4",
       "profileUrl": "https://github.com/rmacklin",
+      "commits": 7
+    },
+    {
+      "login": "yamz8",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/108418515?v=4",
+      "profileUrl": "https://github.com/yamz8",
       "commits": 7
     },
     {
@@ -405,6 +417,12 @@
       "commits": 4
     },
     {
+      "login": "avillagran",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/171427?v=4",
+      "profileUrl": "https://github.com/avillagran",
+      "commits": 4
+    },
+    {
       "login": "bastidotnet",
       "avatarUrl": "https://avatars.githubusercontent.com/u/233381911?v=4",
       "profileUrl": "https://github.com/bastidotnet",
@@ -420,6 +438,12 @@
       "login": "daviewales",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2499066?v=4",
       "profileUrl": "https://github.com/daviewales",
+      "commits": 4
+    },
+    {
+      "login": "drsh4dow",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45247070?v=4",
+      "profileUrl": "https://github.com/drsh4dow",
       "commits": 4
     },
     {
@@ -507,21 +531,15 @@
       "commits": 4
     },
     {
-      "login": "sanjyay",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/102979855?v=4",
-      "profileUrl": "https://github.com/sanjyay",
-      "commits": 4
-    },
-    {
       "login": "saullrb",
       "avatarUrl": "https://avatars.githubusercontent.com/u/50175086?v=4",
       "profileUrl": "https://github.com/saullrb",
       "commits": 4
     },
     {
-      "login": "yamz8",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/108418515?v=4",
-      "profileUrl": "https://github.com/yamz8",
+      "login": "trukhinyuri",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1245379?v=4",
+      "profileUrl": "https://github.com/trukhinyuri",
       "commits": 4
     },
     {
@@ -591,15 +609,15 @@
       "commits": 3
     },
     {
-      "login": "ardavis",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/428480?v=4",
-      "profileUrl": "https://github.com/ardavis",
+      "login": "anandude",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/153972540?v=4",
+      "profileUrl": "https://github.com/anandude",
       "commits": 3
     },
     {
-      "login": "avillagran",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/171427?v=4",
-      "profileUrl": "https://github.com/avillagran",
+      "login": "ardavis",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/428480?v=4",
+      "profileUrl": "https://github.com/ardavis",
       "commits": 3
     },
     {
@@ -831,6 +849,12 @@
       "commits": 2
     },
     {
+      "login": "IronsideXXVI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/124108462?v=4",
+      "profileUrl": "https://github.com/IronsideXXVI",
+      "commits": 2
+    },
+    {
       "login": "KazeTachinuu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/90521430?v=4",
       "profileUrl": "https://github.com/KazeTachinuu",
@@ -840,12 +864,6 @@
       "login": "LunarLollipop",
       "avatarUrl": "https://avatars.githubusercontent.com/u/119542281?v=4",
       "profileUrl": "https://github.com/LunarLollipop",
-      "commits": 2
-    },
-    {
-      "login": "Macho0x",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/187364057?v=4",
-      "profileUrl": "https://github.com/Macho0x",
       "commits": 2
     },
     {
@@ -915,12 +933,6 @@
       "commits": 2
     },
     {
-      "login": "anandude",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/153972540?v=4",
-      "profileUrl": "https://github.com/anandude",
-      "commits": 2
-    },
-    {
       "login": "andnig",
       "avatarUrl": "https://avatars.githubusercontent.com/u/30227237?v=4",
       "profileUrl": "https://github.com/andnig",
@@ -975,6 +987,12 @@
       "commits": 2
     },
     {
+      "login": "catlee",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54458?v=4",
+      "profileUrl": "https://github.com/catlee",
+      "commits": 2
+    },
+    {
       "login": "dec05eba",
       "avatarUrl": "https://avatars.githubusercontent.com/u/66856951?v=4",
       "profileUrl": "https://github.com/dec05eba",
@@ -1014,6 +1032,12 @@
       "login": "fldc",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1707457?v=4",
       "profileUrl": "https://github.com/fldc",
+      "commits": 2
+    },
+    {
+      "login": "grold",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/309592?v=4",
+      "profileUrl": "https://github.com/grold",
       "commits": 2
     },
     {
@@ -1098,6 +1122,12 @@
       "login": "meirdick",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3604649?v=4",
       "profileUrl": "https://github.com/meirdick",
+      "commits": 2
+    },
+    {
+      "login": "namespaceMarcello",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/176920116?v=4",
+      "profileUrl": "https://github.com/namespaceMarcello",
       "commits": 2
     },
     {
@@ -1203,9 +1233,9 @@
       "commits": 2
     },
     {
-      "login": "trukhinyuri",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1245379?v=4",
-      "profileUrl": "https://github.com/trukhinyuri",
+      "login": "tntmarket",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1150079?v=4",
+      "profileUrl": "https://github.com/tntmarket",
       "commits": 2
     },
     {
@@ -1218,6 +1248,12 @@
       "login": "vaqMAD",
       "avatarUrl": "https://avatars.githubusercontent.com/u/102812694?v=4",
       "profileUrl": "https://github.com/vaqMAD",
+      "commits": 2
+    },
+    {
+      "login": "vincentkoc",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25068?v=4",
+      "profileUrl": "https://github.com/vincentkoc",
       "commits": 2
     },
     {
@@ -1284,6 +1320,12 @@
       "login": "AlwaysRead",
       "avatarUrl": "https://avatars.githubusercontent.com/u/120454422?v=4",
       "profileUrl": "https://github.com/AlwaysRead",
+      "commits": 1
+    },
+    {
+      "login": "AndreasAdi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/49746748?v=4",
+      "profileUrl": "https://github.com/AndreasAdi",
       "commits": 1
     },
     {
@@ -1515,12 +1557,6 @@
       "commits": 1
     },
     {
-      "login": "Mane-Pal",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/26870247?v=4",
-      "profileUrl": "https://github.com/Mane-Pal",
-      "commits": 1
-    },
-    {
       "login": "MoizIbnYousaf",
       "avatarUrl": "https://avatars.githubusercontent.com/u/148609638?v=4",
       "profileUrl": "https://github.com/MoizIbnYousaf",
@@ -1701,12 +1737,6 @@
       "commits": 1
     },
     {
-      "login": "almondsun",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/200399178?v=4",
-      "profileUrl": "https://github.com/almondsun",
-      "commits": 1
-    },
-    {
       "login": "antonkesy",
       "avatarUrl": "https://avatars.githubusercontent.com/u/25124866?v=4",
       "profileUrl": "https://github.com/antonkesy",
@@ -1854,12 +1884,6 @@
       "login": "carljohanlandin",
       "avatarUrl": "https://avatars.githubusercontent.com/u/40301341?v=4",
       "profileUrl": "https://github.com/carljohanlandin",
-      "commits": 1
-    },
-    {
-      "login": "catlee",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/54458?v=4",
-      "profileUrl": "https://github.com/catlee",
       "commits": 1
     },
     {
@@ -2034,12 +2058,6 @@
       "login": "edschofield",
       "avatarUrl": "https://avatars.githubusercontent.com/u/78314?v=4",
       "profileUrl": "https://github.com/edschofield",
-      "commits": 1
-    },
-    {
-      "login": "elmarculino",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/14433828?v=4",
-      "profileUrl": "https://github.com/elmarculino",
       "commits": 1
     },
     {
@@ -2331,6 +2349,12 @@
       "commits": 1
     },
     {
+      "login": "jpenagg",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7673571?v=4",
+      "profileUrl": "https://github.com/jpenagg",
+      "commits": 1
+    },
+    {
       "login": "jra3",
       "avatarUrl": "https://avatars.githubusercontent.com/u/419698?v=4",
       "profileUrl": "https://github.com/jra3",
@@ -2469,18 +2493,6 @@
       "commits": 1
     },
     {
-      "login": "marcotroisi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/429760?v=4",
-      "profileUrl": "https://github.com/marcotroisi",
-      "commits": 1
-    },
-    {
-      "login": "martinstork",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/15929191?v=4",
-      "profileUrl": "https://github.com/martinstork",
-      "commits": 1
-    },
-    {
       "login": "mayaanhafeez",
       "avatarUrl": "https://avatars.githubusercontent.com/u/188756654?v=4",
       "profileUrl": "https://github.com/mayaanhafeez",
@@ -2511,27 +2523,9 @@
       "commits": 1
     },
     {
-      "login": "mrtnin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/84600?v=4",
-      "profileUrl": "https://github.com/mrtnin",
-      "commits": 1
-    },
-    {
-      "login": "mtk3d",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/12657846?v=4",
-      "profileUrl": "https://github.com/mtk3d",
-      "commits": 1
-    },
-    {
       "login": "mythz",
       "avatarUrl": "https://avatars.githubusercontent.com/u/89361?v=4",
       "profileUrl": "https://github.com/mythz",
-      "commits": 1
-    },
-    {
-      "login": "namespaceMarcello",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/176920116?v=4",
-      "profileUrl": "https://github.com/namespaceMarcello",
       "commits": 1
     },
     {
