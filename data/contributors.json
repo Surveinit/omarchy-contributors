@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T11:56:47Z",
+  "generatedAt": "2026-12-31T12:25:06Z",
   "repository": "basecamp/omarchy",
   "contributors": [
     {
       "login": "dhh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2741?v=4",
       "profileUrl": "https://github.com/dhh",
-      "commits": 6015
+      "commits": 6051
     },
     {
       "login": "ryanrhughes",
@@ -18,13 +18,13 @@
       "login": "omarchybot",
       "avatarUrl": "https://avatars.githubusercontent.com/u/317366263?v=4",
       "profileUrl": "https://github.com/omarchybot",
-      "commits": 778
+      "commits": 795
     },
     {
       "login": "emirb",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3412241?v=4",
       "profileUrl": "https://github.com/emirb",
-      "commits": 243
+      "commits": 247
     },
     {
       "login": "spencerbull",
@@ -36,7 +36,7 @@
       "login": "ThePrimeagen",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4458174?v=4",
       "profileUrl": "https://github.com/ThePrimeagen",
-      "commits": 99
+      "commits": 100
     },
     {
       "login": "birkskyum",
@@ -117,6 +117,12 @@
       "commits": 18
     },
     {
+      "login": "ZaneRamseyGP",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/368421142?v=4",
+      "profileUrl": "https://github.com/ZaneRamseyGP",
+      "commits": 15
+    },
+    {
       "login": "turbineBMW",
       "avatarUrl": "https://avatars.githubusercontent.com/u/103607286?v=4",
       "profileUrl": "https://github.com/turbineBMW",
@@ -127,12 +133,6 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/7087?v=4",
       "profileUrl": "https://github.com/xdanger",
       "commits": 14
-    },
-    {
-      "login": "ZaneRamseyGP",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/368421142?v=4",
-      "profileUrl": "https://github.com/ZaneRamseyGP",
-      "commits": 12
     },
     {
       "login": "alansikora",
@@ -768,6 +768,12 @@
       "login": "keylimesoda",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7773610?v=4",
       "profileUrl": "https://github.com/keylimesoda",
+      "commits": 3
+    },
+    {
+      "login": "kvnloo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7121943?v=4",
+      "profileUrl": "https://github.com/kvnloo",
       "commits": 3
     },
     {
